@@ -8,4 +8,5 @@ redis:7.4-alpine
 getmeili/meilisearch:v1.55.1
 certbot/certbot:v5.10.0
 glitchtip/glitchtip:6.2.6
+glitchtip/glitchtip:7.0.0
 grafana/grafana:13.0.13
