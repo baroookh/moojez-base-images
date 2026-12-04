@@ -8,7 +8,10 @@ name: Umami
 # change to UMAMI_VERSION below. The same release is built again (a change
 # to this file) when its base has OS fixes: --pull takes node's newest
 # build of the tag Umami names, and its apk the newest curl (2026-11-09:
-# curl 8.22.0-r0 -> 8.23.0-r0, CVE-2026-92392).
+# curl 8.22.0-r0 -> 8.23.0-r0, CVE-2026-92392). The runner stage's own
+# install (pnpm add npm-run-all, prisma and the rest, unlocked) takes npm's
+# newest too (2026-12-04: cross-spawn 6.0.6 and 7.0.6 -> 6.0.7 and 7.1.0 or
+# later, CVE-2026-137199).
 on:
   push:
     branches: [main]
